@@ -1,0 +1,8 @@
+Updating ad95b0a..2c184ed
+Fast-forward
+ .github/ISSUE_TEMPLATE/bug_report.md      | 18 ++++++++++--------
+ .github/ISSUE_TEMPLATE/feature_request.md |  1 -
+ .github/workflows/close_pr.yml            | 18 +++++++++---------
+ CODE_OF_CONDUCT.md                        | 22 +++++++++++-----------
+ README.md                                 |  2 ++
+ 5 files changed, 32 insertions(+), 29 deletions(-)
